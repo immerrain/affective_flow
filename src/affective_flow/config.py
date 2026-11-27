@@ -1,0 +1,22 @@
+from pathlib import Path
+
+
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+
+DATA_DIR = PROJECT_ROOT / "data"
+VIDEOS_DIR = DATA_DIR / "videos"
+RUNS_DIR = PROJECT_ROOT / "output"
+
+CLIP_DEVICE = "mps"
+CLIP_BATCH_SIZE = 32
+
+RANDOM_SEED = 42
+CLIP_KEYFRAME_COUNT = 16
+CANDIDATE_FRAME_INTERVAL_SECONDS = 0.5
+CLIP_MODEL_NAME = "ViT-B-32"
+CLIP_PRETRAINED = "laion2b_s34b_b79k"
+WHISPER_MODEL = "large-v3"
+WHISPER_DEVICE = "mps"
+WHISPER_COMPUTE_TYPE = "float16"
+TRANSCRIPT_LANGUAGE = "en"
+FRAME_CAPTION_MODEL = "gpt-5.4-mini"

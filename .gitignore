@@ -1,0 +1,44 @@
+# Environment
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pyre/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Jupyter
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Local editors and OS files
+.idea/
+.vscode/
+.vercel/
+.DS_Store
+Thumbs.db
+
+# Local project data and legacy files
+/legacy/
+/data/*
+!/data/videos/
+/data/videos/*
+!/data/videos/.gitkeep
+
+# Generated outputs
+/output/
+.workflow-data/
+*.log
